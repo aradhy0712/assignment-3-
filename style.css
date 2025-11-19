@@ -1,0 +1,92 @@
+.grid{
+    display:grid ;
+    grid-template-columns: 1fr 4fr 4fr;
+    grid-template-rows: 1fr 4fr 3fr 2fr;
+    height: 100vh;
+}
+.box{
+    background-color: rgb(53, 153, 219);
+    border: 2px solid black;
+}
+.logo{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-family: cursive;
+    font-weight: bold;
+    background-color: black;
+    color: azure;
+}
+.nav{
+ grid-column: 2/4;
+ grid-row: 1/2;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 40px;
+ background-color: red;
+}
+.nav a{
+    text-decoration: none;
+    font-size: 30px;
+}
+.hero{
+    display: flex;
+  align-items: center;
+    justify-content: center;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/023/210/177/large/loop-orange-red-horizontal-gradient-abstract-background-video.jpg);
+    background-position: center;
+    background-size:cover;
+    font-size: 60px;
+    grid-column: 1/4;
+    grid-row: 2/3;
+    color: aliceblue;
+    
+}
+
+.about{
+    grid-column: 1/3;
+    grid-row: 3/4;
+    background-color:beige
+}
+.image{
+    grid-column: 3/4;
+    grid-row: 3/4;
+    background-image: url(https://wallpapers.com/images/featured/laptop-murjp1nk4lp1idlt.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+.offer{
+    grid-column: 1/3;
+    grid-row: 4/5;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;   
+   background-color: blanchedalmond; 
+
+}
+
+.contact{
+    grid-column: 3/4;
+    grid-row: 4/5;
+   padding: 40px 20px;
+   background-color: rgb(164, 169, 170);
+}
+h2{
+    font-weight: bold;
+  
+}
+/* hgdguifgufhdfhcdiecvhiefvhifhifhifhsisdfhikshsikdchjikw */
+@media screen and (max-width:600px){
+    .nav a {
+        font-size: 20px;
+    }
+    .hero{
+        font-size: 40px;
+}
+}
